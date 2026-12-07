@@ -23,5 +23,5 @@ The queries operate across a relational e-commerce & event-tracking database:
 * `README.md` — Database schema overview and SQL techniques summary.
 
 ## 📊 Query Output Preview (User Sessionization)
-Sample execution output from Redash showing clickstream event grouping into `session_id`s across **126,405 rows** (`1s` runtime):
+Sample execution output from Redash showing clickstream event grouping into `session_id`s across **126,405 rows** (`3s` runtime):
 <img width="1280" height="795" alt="{E5E603DE-3643-4429-BA50-F0C807120FD2}" src="https://github.com/user-attachments/assets/538f7dc8-da3c-4889-85c3-e1233833cfff" />
